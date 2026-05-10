@@ -1,1 +1,7 @@
-# Anuradha-CE1
+#🧑‍💻 SKILLS
+- C Programming
+- Python
+- Java
+- HTML
+- AI tool
+- C++
